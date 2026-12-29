@@ -32,8 +32,10 @@ Cara Pasang di Homedroid (Ringkas)
 2. Pilih Upload archive → unggah bot-wa-hijab-homedroid.tar.gz.
 3. Atur Runtime: Node.js, Port: 3000, Start command: npm start.
 4 .Tambahkan Environment Variables 👇
-  Environment Variables
-  PORT=3000
+
+Environment Variables
+
+PORT=3000
 DASHBOARD_PASSWORD= Buat Passwowrd Kamu Sendiri
 LOGIN_METHOD=qr
 ADMIN_NUMBERS=6281234567890
